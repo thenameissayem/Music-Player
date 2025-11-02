@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="shortcut icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsKHAL_4UKIA7BKaJHQy7QbQpPnW9W9VGTVg&s" type="image/x-icon">
+  <link rel="stylesheet" href="style.css" />
+  <title>Odio - Music Player</title>
+</head>
+
+<body>
+  <button id="theme-toggle" aria-label="Toggle theme">Light Mode</button>
+
+  <div class="main">
+    <div class="left"></div>
+    <div class="right">
+      <h3>All Songs.</h3>
+      <div id="all-songs"></div>
+    </div>
+  </div>
+
+  
+  <div class="player">
+    <div class="controls">
+      <h3 class="backward"><i class="ri-skip-back-fill"></i></h3>
+      <h3 class="play"><i class="ri-play-fill"></i></h3>
+      <h3 class="forward"><i class="ri-skip-forward-fill"></i></h3>
+
+      <div class="volume-container">
+        <i id="volume-icon" class="ri-volume-up-fill"></i>
+        <input type="range" id="volume-bar" min="0" max="1" step="0.01" value="1" />
+      </div>
+    </div>
+
+
+    <div class="progress-container">
+      <span id="current-time">0:00</span>
+      <input type="range" id="progress-bar" value="0" min="0" max="100" />
+      <span id="total-duration">0:00</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
